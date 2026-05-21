@@ -1,0 +1,8 @@
+﻿venv/
+node_modules/
+__pycache__/
+*.dll
+*.mp4
+*.onnx
+build/
+uploads/
